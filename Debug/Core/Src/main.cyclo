@@ -1,0 +1,16 @@
+../Core/Src/main.c:45:6:VCP_ISR_PushByte	2
+../Core/Src/main.c:51:12:pop_byte	2
+../Core/Src/main.c:59:13:log_str	1
+../Core/Src/main.c:64:16:read_nfault_low	2
+../Core/Src/main.c:69:13:apply_motor	11
+../Core/Src/main.c:103:13:stop_all	1
+../Core/Src/main.c:113:13:print_help	1
+../Core/Src/main.c:128:13:print_status	3
+../Core/Src/main.c:141:13:handle_cmd	30
+../Core/Src/main.c:208:5:main	12
+../Core/Src/main.c:278:13:SystemPower_Config	2
+../Core/Src/main.c:287:13:SystemClock_Config	4
+../Core/Src/main.c:319:13:MX_GPIO_Init	1
+../Core/Src/main.c:349:13:MX_TIM3_Init	2
+../Core/Src/main.c:381:13:MX_UART4_Init	2
+../Core/Src/main.c:418:6:Error_Handler	1

@@ -1,0 +1,16 @@
+../Core/Src/main.c:45:6:VCP_ISR_PushByte	24	static
+../Core/Src/main.c:51:12:pop_byte	16	static
+../Core/Src/main.c:59:13:log_str	16	static
+../Core/Src/main.c:64:16:read_nfault_low	8	static
+../Core/Src/main.c:69:13:apply_motor	40	static
+../Core/Src/main.c:103:13:stop_all	4	static
+../Core/Src/main.c:113:13:print_help	8	static
+../Core/Src/main.c:128:13:print_status	232	static
+../Core/Src/main.c:141:13:handle_cmd	40	static
+../Core/Src/main.c:208:5:main	96	static
+../Core/Src/main.c:278:13:SystemPower_Config	8	static
+../Core/Src/main.c:287:13:SystemClock_Config	128	static
+../Core/Src/main.c:319:13:MX_GPIO_Init	56	static
+../Core/Src/main.c:349:13:MX_TIM3_Init	64	static
+../Core/Src/main.c:381:13:MX_UART4_Init	240	static
+../Core/Src/main.c:418:6:Error_Handler	4	static,ignoring_inline_asm
